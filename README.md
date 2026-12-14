@@ -2,7 +2,7 @@
 
 A lightweight, real-time collaborative timetable for coordinating schedules with friends across different time zones. Paint your daily routine onto a shared board, share the link, and instantly see when everyone is free.
 
-**Live App:** https://YOUR-USERNAME.github.io/timetable/
+**Live App:** https://ksfromnnepal.github.io/timetable/
 
 ## Features
 
