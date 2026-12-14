@@ -2,7 +2,7 @@
 
 A lightweight, real-time collaborative timetable for coordinating schedules with friends across different time zones. Paint your daily routine onto a shared board, share the link, and instantly see when everyone is free.
 
-**Live App:** https://ksr-from-nnepal.github.io/timetable/
+**Live App:** https://ksr-from-nepal.github.io/timetable/
 
 ## Features
 
